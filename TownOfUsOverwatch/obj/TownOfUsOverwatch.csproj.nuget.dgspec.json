@@ -1,0 +1,117 @@
+{
+  "format": 1,
+  "restore": {
+    "G:\\Others\\among us test\\TownOfUsOverwatch\\TownOfUsOverwatch\\TownOfUsOverwatch.csproj": {}
+  },
+  "projects": {
+    "G:\\Others\\among us test\\TownOfUsOverwatch\\TownOfUsOverwatch\\TownOfUsOverwatch.csproj": {
+      "version": "0.0.1-Alice",
+      "restore": {
+        "projectUniqueName": "G:\\Others\\among us test\\TownOfUsOverwatch\\TownOfUsOverwatch\\TownOfUsOverwatch.csproj",
+        "projectName": "TownOfUsOverwatch",
+        "projectPath": "G:\\Others\\among us test\\TownOfUsOverwatch\\TownOfUsOverwatch\\TownOfUsOverwatch.csproj",
+        "packagesPath": "C:\\Users\\alexa\\.nuget\\packages\\",
+        "outputPath": "G:\\Others\\among us test\\TownOfUsOverwatch\\TownOfUsOverwatch\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "G:\\Others\\among us test\\TownOfUsOverwatch\\NuGet.Config",
+          "C:\\Users\\alexa\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net6.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {},
+          "https://nuget.bepinex.dev/v3/index.json": {},
+          "https://nuget.reactor.gg/v3/index.json": {}
+        },
+        "frameworks": {
+          "net6.0": {
+            "framework": "net6.0",
+            "targetAlias": "net6.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.300"
+      },
+      "frameworks": {
+        "net6.0": {
+          "framework": "net6.0",
+          "targetAlias": "net6.0",
+          "dependencies": {
+            "AllOfUs.MiraAPI": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[0.3.9-ci.904, )"
+            },
+            "AmongUs.GameLibs.Steam": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[2026.3.31, )"
+            },
+            "BepInEx.AutoPlugin": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[1.1.0, )"
+            },
+            "BepInEx.IL2CPP.MSBuild": {
+              "include": "Compile, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[2.1.0-rc.1, )"
+            },
+            "BepInEx.Unity.IL2CPP": {
+              "target": "Package",
+              "version": "[6.0.0-be.785, )"
+            },
+            "Reactor": {
+              "target": "Package",
+              "version": "[2.5.0-ci.371, )"
+            },
+            "SonarAnalyzer.CSharp": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[10.27.0.140913, )"
+            },
+            "StyleCop.Analyzers": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[1.1.118, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.301\\RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
